@@ -22,6 +22,7 @@
 * Roboter: selbstfahrende einheit
 * Node: wegpunkt innerhalb der Lagerhalle, alle Nodes sind verbunden
 * MockData: Repräsentiert schnittstelle zur Datenbank
+* Lieferung: repräsentiert einen LKW mit Waren Uhrzeit usw
 
 ### Grobe Aufgabenverteilung festlegen
 * Felix: darstellung der Map (+supervisor für swing-Themen)
