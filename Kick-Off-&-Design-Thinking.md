@@ -1,4 +1,4 @@
-# Kick-Off 27.03.
+# 27.03.
 
 ## Persona
 ### Günther Steiner, 44, Warehouse-manager
