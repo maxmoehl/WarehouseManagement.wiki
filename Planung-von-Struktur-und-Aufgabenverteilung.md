@@ -1,4 +1,4 @@
-## Agenda
+## Agenda (28.03.2019)
 1. Git konfigurieren
 2. Einführung in Swing
 3. Aufbau der Anwendung klären
