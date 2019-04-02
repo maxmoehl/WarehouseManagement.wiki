@@ -2,34 +2,34 @@
 
 ## Persona
 ### Günther Steiner, 44, Warehouse-manager
-### Background:
-* Married
-* 2 Children
-### Tasks
-1. Coordinates flow of goods
-2. Quality assurance
-3. Staff and time management
-4. Monitors and prepares Inventory
-### Main Goals
-* Less and easier work
-* Higher efficiency
-* Smooth processes
+### Hintergrund:
+* verheiratet
+* 2 Kinder
+### Aufgaben
+1. Warenfluss managen
+2. Qualitätssicherung
+3. Personal- und Zeitmanagment
+4. Inventar kontrollieren
+### Hauptziele
+* Einfachere und weniger arbeit
+* Höhere effizienz
+* Flüssige Abläufe
 ### Pain points
-* Lack of communication between management and employees
-* Lots of paperwork
-* Inconsistent/Inaccurate records
-### Needs
-* Better and easier warehouse monitoring
-* Less paperwork
-* Accurate data
+* Fehlende Kommunikation zwischen Mitarbeitern und Managment
+* Viel Papierarbeit
+* Inkonsistente und unvollständige Daten
+### Bedürfnisse
+* Besseres und Einfacheres Warenmanagment
+* Weniger Papierarbeit
+* Genauere Daten
 ### Stakeholder
-* Truck driver / logistics partner
-* Employees
-* Manager
-* Customer
-### Competencies
+* LKW-Fahrer / Logistikpartner
+* Mitarbeiter
+* Managment
+* Kunden (intern/extern)
+### Kompetenzen
 * Power User
-* Reactive
-* Lone Fighter
+* Reaktiv
+* Einzelkämpfer
 ### Point of View
-Der Warehousemanager eines mittelständischen Unternehmens, Günther Steiner kämpft mit Papierkram und zeitaufwändigen/repitetiven Aufgaben und würde sich gerne einen besseren Überblick sein Lager verschaffen.
+Der Warehousemanager eines mittelständischen Unternehmens, Günther Steiner, kämpft mit Papierkram und zeitaufwändigen/repitetiven Aufgaben und würde sich gerne einen besseren Überblick sein Lager verschaffen.
