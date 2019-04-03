@@ -1,3 +1,9 @@
-Protokolle
-* [Kick-Off & Design Thinking](https://github.com/maxmoehl/WarehouseManagment/wiki/Kick-Off-&-Design-Thinking)
+Protokolle (in chronologischer Reihnfolge):
+* [Kick-Off & Design Thinking (mit Persona)](https://github.com/maxmoehl/WarehouseManagment/wiki/Kick-Off-&-Design-Thinking)
 * [Planung von Struktur und Aufgabenverteilung](https://github.com/maxmoehl/WarehouseManagment/wiki/Planung-von-Struktur-und-Aufgabenverteilung)
+
+Dokumente:
+* Scope
+* ER-/Klassendiagramm
+* typischer Arbeitstag eines Lagermanagers
+* [Userdoku](https://github.com/maxmoehl/WarehouseManagment/blob/master/README.md)
