@@ -4,6 +4,8 @@ Protokolle (in chronologischer Reihnfolge):
 
 Dokumente:
 * Scope
-* ER-/Klassendiagramm
+* ER-Diagramm
+* Klassendiagramm
+* Architekturdiagramm
 * typischer Arbeitstag eines Lagermanagers
 * [Userdoku](https://github.com/maxmoehl/WarehouseManagment/blob/master/README.md)
