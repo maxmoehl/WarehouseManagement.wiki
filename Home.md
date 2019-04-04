@@ -7,5 +7,5 @@ Dokumente:
 * ER-Diagramm
 * Klassendiagramm
 * Architekturdiagramm
-* typischer Arbeitstag eines Lagermanagers
+* [typischer Arbeitstag eines Lagermanagers](https://github.com/maxmoehl/WarehouseManagment/wiki/Typischer-Arbeitsaltag---Warehousemanager)
 * [Userdoku](https://github.com/maxmoehl/WarehouseManagment/blob/master/README.md)
