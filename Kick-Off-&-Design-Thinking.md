@@ -40,3 +40,5 @@ Der Warehousemanager eines mittelständischen Unternehmens, Günther Steiner, k�
 ![Persona - Günther Steiner](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/IMG_20190327_134752.jpg)
 
 ![Zusammenfassung zum Problem](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/IMG_20190327_134804.jpg)
+
+![Paper Prototype](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/prototyp%20WarehouseManagement.png)
