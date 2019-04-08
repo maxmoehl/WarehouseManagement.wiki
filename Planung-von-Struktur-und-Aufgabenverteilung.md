@@ -28,3 +28,6 @@
 * Felix: darstellung der Map (+supervisor für swing-Themen)
 * A&A: JMenuBar aufbauen und Info-Bereich des Dashboards (+Info-Fenster)
 * Max: Aufbau Controller (+Roboter, Nodes und Routing)
+
+### Recherche und Quellensammlung anlegen
+* A&A: Erster Pitch der Präsentation, Quellensuche, A day in the life of..., Stakeholder-Map(https://github.com/maxmoehl/WarehouseManagment/wiki/Typischer-Arbeitsaltag-Warehousemanager)
