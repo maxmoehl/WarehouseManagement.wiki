@@ -31,3 +31,4 @@
 
 ### Recherche und Quellensammlung anlegen
 * A&A: Erster Pitch der Präsentation, Quellensuche, A day in the life of..., Stakeholder-Map(https://github.com/maxmoehl/WarehouseManagment/wiki/Typischer-Arbeitsaltag-Warehousemanager)
+* Statistiken, Prognosen, The Future Of The Professions (https://github.com/maxmoehl/WarehouseManagment/wiki/The-Future-of-the-Professions)
