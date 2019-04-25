@@ -1,12 +1,13 @@
 Protokolle (in chronologischer Reihnfolge):
 * [Kick-Off & Design Thinking (mit Persona)](https://github.com/maxmoehl/WarehouseManagment/wiki/Kick-Off-&-Design-Thinking)
 * [Planung von Struktur und Aufgabenverteilung](https://github.com/maxmoehl/WarehouseManagment/wiki/Planung-von-Struktur-und-Aufgabenverteilung)
-* [Coding Session am 17.04](https://github.com/maxmoehl/WarehouseManagment/wiki/Coding-Session-17.04.2019)
+* [Übersicht verschaffen, weitere Assignments, Anlegen neuer Issues](https://github.com/maxmoehl/WarehouseManagment/wiki/Übersicht-verschaffen,-weitere-Assignments,-Anlegen-neuer-Issues)
 
 Dokumente:
 * Scope
 * ER-Diagramm
 * Klassendiagramm
 * Architekturdiagramm
-* typischer Arbeitstag eines Lagermanagers
+* [typischer Arbeitstag eines Lagermanagers](https://github.com/maxmoehl/WarehouseManagment/wiki/Typischer-Arbeitsaltag-Warehousemanager)
 * [Userdoku](https://github.com/maxmoehl/WarehouseManagment/blob/master/README.md)
+* [Recherche zum Thema "the future of the professions"](https://github.com/maxmoehl/WarehouseManagment/wiki/The-Future-of-the-Professions)
