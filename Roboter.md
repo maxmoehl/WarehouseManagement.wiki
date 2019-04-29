@@ -1,0 +1,3 @@
+Funktion
+--------
+Die Roboterklasse repräsentiert einen physischen Roboter im Warenlager, der Waren zwischen verschiedenen Punkten hin und her transportieren kann. Um Waren zu transportieren und umzuladen hat der Roboter ein Inventar ([inventoryMaterialType](https://maxmoehl.github.io/warehousemanagment/navigation/Robot.html#inventoryMaterialType) und [inventoryAmount](https://maxmoehl.github.io/warehousemanagment/navigation/Robot.html#inventoryAmount)) und eine Methode [load](https://maxmoehl.github.io/warehousemanagment/navigation/Robot.html#load--) um Waren, wenn er an einem Lager oder einer Verladebay ist, ein beziehungsweise auszuladen.
