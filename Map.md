@@ -1,3 +1,5 @@
 Die [Map](https://maxmoehl.github.io/warehousemanagement/Map.html) ist für die Darstellung des Warenlagers zuständig und enthält alle Nodes. Da es pro Programminstanz nur eine einzige Map gibt wurde sie als Singleton implementiert, dafür hat sie eine private Innere Klasse [MapHolder](https://maxmoehl.github.io/warehousemanagement/Map.MapHolder.html) und eine statische Methode [getMap](https://maxmoehl.github.io/warehousemanagement/Map.html#getMap--).
 
 Die Map wird im Programm innerhalb eines JScrollPanes implementiert da die Map beliebig große sein kann.
+
+Da Roboter um ihre Route zu berechnen Werte der einzelnen Nodes verändern müssen ([distance](https://maxmoehl.github.io/warehousemanagement/navigation/Node.html#distance) und [shortestPath](https://maxmoehl.github.io/warehousemanagement/navigation/Node.html#shortestPath)) dürfen nicht zwei Roboter gleichzeitig die Route berechnen. Dafür wurde in der Map das Object [nodeLock](https://maxmoehl.github.io/warehousemanagement/Map.html#nodeLock) eingeführt, auf das Roboter vor der Routenberechnnung mit `synchronized` zugreifen und somit den Zugriff für alle anderen sperren.
