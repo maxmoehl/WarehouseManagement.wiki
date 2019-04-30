@@ -1,1 +1,1 @@
-TODO
+Die [Map](https://maxmoehl.github.io/warehousemanagement/Map.html) ist für die Darstellung des Warenlagers und enthält alle Nodes. Da es pro Programminstanz nur eine einzige Map gibt wurde sie als Singleton implementiert, dafür hat sie eine private Innere Klasse [MapHolder](https://maxmoehl.github.io/warehousemanagement/Map.MapHolder.html) und eine statische Methode [getMap](https://maxmoehl.github.io/warehousemanagement/Map.html#getMap--).
