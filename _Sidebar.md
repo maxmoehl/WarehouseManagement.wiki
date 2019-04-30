@@ -15,3 +15,6 @@ Dokumente:
 * [Technische Dokumentation](https://github.com/maxmoehl/WarehouseManagment/wiki/Technische-Dokumetation)
   * [Map](https://github.com/maxmoehl/WarehouseManagment/wiki/Map)
   * [Roboter](https://github.com/maxmoehl/WarehouseManagment/wiki/Roboter)
+  * [Nodes](https://github.com/maxmoehl/WarehouseManagment/wiki/Nodes)
+* [Storyline](https://github.com/maxmoehl/WarehouseManagment/wiki/Storyline)
+* Innovation
