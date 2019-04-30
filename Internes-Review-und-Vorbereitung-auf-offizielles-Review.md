@@ -15,3 +15,11 @@
 * Sammeln von relevanten Statistiken u. Literaturen 
 * Präsentation des Prototyps (Was war die Grundidee?, Veränderung und Entwicklungen, Logischer u. Systematischer Aufbau)
 * Aufbau der Storyline erstellen [Storyline](https://github.com/maxmoehl/WarehouseManagment/wiki/Storyline)
+
+## Vorbereitung für das Review 
+* Noch ein kurzes Meeting nächste Woche für das Review 
+* Viel liefern, damit wir zu vielen Sachen Feedback bekommen
+* Theoretischer Teil muss noch 
+* Debugging der kleinen Fehler und idealerweise große Probleme vor dem Review identifizieren 
+* User-Testing mit allen Teammitglieder um weitere Fehler zu finden --> Dazu Feedback an die Entwickler für die kommende Woche vorbereiten 
+* User Doku schreiben 
