@@ -5,7 +5,7 @@ Protokolle (in chronologischer Reihnfolge):
 * [Internes Review und Vorbereitung auf offizielles Review](https://github.com/maxmoehl/WarehouseManagment/wiki/Internes-Review-und-Vorbereitung-auf-offizielles-Review)
 
 Dokumente:
-* Scope
+* [Scope](https://github.com/maxmoehl/WarehouseManagment/wiki/Scope)
 * ER-Diagramm
 * Klassendiagramm
 * Architekturdiagramm
