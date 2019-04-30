@@ -10,4 +10,4 @@
 ## gewählte Lösung
 
 
-## (Prototyp)[www.github.de]
+## [Prototyp] (www.github.de)
