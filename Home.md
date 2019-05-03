@@ -6,7 +6,7 @@ Protokolle (in chronologischer Reihnfolge):
 
 Dokumente:
 * [Scope](https://github.com/maxmoehl/WarehouseManagment/wiki/Scope)
-* ER-Diagramm
+* [ER Diagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/ER-Diagramm)
 * Klassendiagramm
 * Architekturdiagramm
 * [typischer Arbeitstag eines Lagermanagers](https://github.com/maxmoehl/WarehouseManagment/wiki/Typischer-Arbeitsaltag-Warehousemanager)
