@@ -1,0 +1,1 @@
+![](https://github.com/maxmoehl/WarehouseManagment/blob/master/Documents/er-entwurf.png)
