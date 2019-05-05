@@ -9,6 +9,7 @@ Dokumente:
 * [ER Diagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/ER-Diagramm)
 * Klassendiagramm
 * Architekturdiagramm
+* [Digitaler Prototyp](https://github.com/maxmoehl/WarehouseManagment/wiki/Digitaler-Prototyp)
 * [typischer Arbeitstag eines Lagermanagers](https://github.com/maxmoehl/WarehouseManagment/wiki/Typischer-Arbeitsaltag-Warehousemanager)
 [Digitaler Prototyp ](https://github.com/maxmoehl/WarehouseManagment/wiki/Digitaler-Prototyp)
 * [Userdoku](https://github.com/maxmoehl/WarehouseManagment/blob/master/README.md)
