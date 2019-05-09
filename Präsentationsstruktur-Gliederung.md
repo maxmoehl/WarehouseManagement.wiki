@@ -21,8 +21,8 @@
 ## 3.6  Finaler Prototyp 
 
 # 4.	(Fazit) 
-	* New Day in a life of (Direkter Vergleich) (Evtl Felix mit EPK)
-	Problematik ansprechen: Arbeitnehmer welche sich in Zukunft nicht weiterbilden und spezialisieren werden auf der Strecke bleiben. 
+* New Day in a life of (Direkter Vergleich) (Evtl Felix mit EPK) 
+* Problematik ansprechen: Arbeitnehmer welche sich in Zukunft nicht weiterbilden und spezialisieren werden auf der Strecke bleiben. 
 
 
-_**_### Roter Faden:  Design Thinking, Storyline (Vorgehensweise, Fortschritte, Entwicklung im Team), _**_
+### _Roter Faden:  Design Thinking, Storyline (Vorgehensweise, Fortschritte, Entwicklung im Team),_ 
