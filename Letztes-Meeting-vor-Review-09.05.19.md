@@ -7,7 +7,7 @@
 * Wie viel wert wird aufs Design der Anwendung gelegt?
 
 ## Besprechung zur Präsentation
-### * Aufgeteilt in: 
+### Aufgeteilt in: 
 1. Einleitung ("future of professions") 
 2. Berufsbild des Warehousemanagers
 3. Development
@@ -21,6 +21,8 @@
 * Laut Statistiken ist die Logistik Branche am anfälligsten was Job Loss Rate angeht, deswegen auch die Wahl von unserer Persona.
 
 ## Was noch gemacht werden muss: 
-
+* Prio Grid 
+* UI Overhaul + Buttons
+* Darstellung für Präsentations mit Scenes?
 
 
