@@ -24,5 +24,6 @@
 * Prio Grid 
 * UI Overhaul + Buttons
 * Darstellung für Präsentations mit Scenes?
+* EPK für Alltag von Günther und dieses auch mölicherweise in die Präsentation einbauen
 
 
