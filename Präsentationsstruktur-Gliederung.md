@@ -25,4 +25,4 @@
 	Problematik ansprechen: Arbeitnehmer welche sich in Zukunft nicht weiterbilden und spezialisieren werden auf der Strecke bleiben. 
 
 
-### Roter Faden:  Design Thinking, Storyline (Vorgehensweise, Fortschritte, Entwicklung im Team), 
+_**_### Roter Faden:  Design Thinking, Storyline (Vorgehensweise, Fortschritte, Entwicklung im Team), _**_
