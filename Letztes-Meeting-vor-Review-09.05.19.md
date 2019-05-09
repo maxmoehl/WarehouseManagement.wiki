@@ -5,6 +5,7 @@
 * Frage wegen bugs, weniger features, die aber alle Bugfrei laufen, oder mehr features mit einigen Bugs. 
 * Wie zutreffend ist das Fazit? Die Probleme mit wenigeren Arbeitsplätze ansprechen oder gar nicht?
 * Wie viel wert wird aufs Design der Anwendung gelegt?
+* Wie sollten wir mit Testing vorgehen, JUnit?
 
 ## Besprechung zur Präsentation
 ### Aufgeteilt in: 
