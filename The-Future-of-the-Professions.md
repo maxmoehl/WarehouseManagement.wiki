@@ -7,3 +7,5 @@ https://www.pwc.fr/fr/assets/files/pdf/2018/02/impact-of-automation-on-jobs-inte
 https://www.economist.com/graphic-detail/2018/04/24/a-study-finds-nearly-half-of-jobs-are-vulnerable-to-automation
 
 https://www.theverge.com/2017/11/30/16719092/automation-robots-jobs-global-800-million-forecast
+
+[Dossier Zukunft der Arbeit + Gute Quellen](https://www.bvl.de/dossiers/zukunft-der-arbeit)
