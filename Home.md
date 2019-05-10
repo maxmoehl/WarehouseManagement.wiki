@@ -22,3 +22,4 @@ https://ta.planet-beruf.de/tagesablauf-kaufmann-frau-fur-spedition-und-logistikd
   * [Nodes](https://github.com/maxmoehl/WarehouseManagment/wiki/Nodes)
 * [Storyline](https://github.com/maxmoehl/WarehouseManagment/wiki/Storyline)
 * Innovation
+* [Gliederung für Präsentation](https://github.com/maxmoehl/WarehouseManagment/wiki/Präsentationsstruktur-Gliederung)
