@@ -6,7 +6,7 @@
 ## 2.1	Berufsbild
 In Zukunft: 
 * Roboterkoordinator
-* Lageristen - und alle die an der Rampe arbeiten - müssen schon heute oft den Umgang mit Datenbrillen oder intelligenten Handschuhen beherrschen. Und bereits in knapp einem Fünftel der Lager sind fahrerlose Staplersysteme und Smart Container im Einsatz. Das wird Roboterkoordinatoren erfordern, die den Einsatz der Maschinen planen und überwachen.
+Lageristen - und alle die an der Rampe arbeiten - müssen schon heute oft den Umgang mit Datenbrillen oder intelligenten Handschuhen beherrschen. Und bereits in knapp einem Fünftel der Lager sind fahrerlose Staplersysteme und Smart Container im Einsatz. Das wird Roboterkoordinatoren erfordern, die den Einsatz der Maschinen planen und überwachen.
 
 * Daten-Spezialist
 * Das Internet der Dinge wird zudem Datenmengen hervorbringen, von deren Analyse viele in der Logistik gut werden leben können. Daten-Spezialisten werden Abläufe analysieren und so neue, optimierte Lösungen für Logistikaufgaben anbieten.
