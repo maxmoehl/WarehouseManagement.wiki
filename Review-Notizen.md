@@ -30,7 +30,7 @@
 
 ### Stabilität, Tests Diagramme sind die Schwerpunkte 
 
-Verbesserungsvorschläge: 
+## Verbesserungsvorschläge: 
 * Tests
 * Achritekturdiagramm
 * User Dokumentation (nur wie mans zum Laufen bekommt und nicht so ausführlich)
