@@ -16,7 +16,7 @@
 ## 3.1	Scope
 ## 3.2	ER Diagramm und Klassendiagramm 
 ## 3.3	Roboterlogik & Navigation
-## 3.4	Storage, Delivery & Nods
+## 3.4	Storage, Delivery & Nodes
 ## 3.5	UI Aufbau
 ## 3.6  Finaler Prototyp 
 
