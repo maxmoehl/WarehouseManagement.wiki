@@ -1,7 +1,7 @@
 # 1. Einleitung
 ## 1.1	Hinführung zum Thema „The future of the professions”
-## 1.2  Literatur
-## 1.3	Statistiken 
+## 1.2  Literaturen und Statistiken 
+
 #  2	Das Berufsbild des Warehousemanagers (+Veränderung in Zukunft)  
 ## 2.1	Berufsbild
 ## 2.2	Design Challange
