@@ -1,0 +1,1 @@
+![Klassendiagramm](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/UML.svg)
