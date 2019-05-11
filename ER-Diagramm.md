@@ -1,1 +1,1 @@
-![](https://github.com/maxmoehl/WarehouseManagment/blob/master/Documents/er-entwurf.png)
+![ER-Diagramm](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/er-entwurf.png)
