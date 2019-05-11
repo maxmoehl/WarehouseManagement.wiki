@@ -4,4 +4,6 @@ Die Map wird im Programm innerhalb eines `JScrollPanes` implementiert da die Map
 
 ![Node-Struktur](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/Node%20Struktur.svg)
 
+_(Alle Fotos sind unter [Pictures](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures) in voller Auflösung zu finden)_
+
 Da [Roboter](https://maxmoehl.github.io/warehousemanagement/navigation/Robot.html) um ihre Route zu berechnen Werte der einzelnen [Nodes](https://maxmoehl.github.io/warehousemanagement/navigation/Node.html) verändern müssen ([distance](https://maxmoehl.github.io/warehousemanagement/navigation/Node.html#distance) und [shortestPath](https://maxmoehl.github.io/warehousemanagement/navigation/Node.html#shortestPath)) dürfen nicht zwei [Roboter](https://maxmoehl.github.io/warehousemanagement/navigation/Robot.html) gleichzeitig die Route berechnen. Dafür wurde in Map das `Object` [nodeLock](https://maxmoehl.github.io/warehousemanagement/Map.html#nodeLock) eingeführt, dessen `Monitor` der aktuelle `Thread` des [Roboters](https://maxmoehl.github.io/warehousemanagement/navigation/Robot.html) besitzen muss. Somit ist sichergestellt das nur ein [Roboter](https://maxmoehl.github.io/warehousemanagement/navigation/Robot.html) gleichzeitig eine Route berechnen kann.
