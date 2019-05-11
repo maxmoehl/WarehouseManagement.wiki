@@ -13,8 +13,7 @@ Dokumente:
 * Architekturdiagramm
 * [Digitaler Prototyp](https://github.com/maxmoehl/WarehouseManagment/wiki/Digitaler-Prototyp)
 * [typischer Arbeitstag eines Lagermanagers](https://github.com/maxmoehl/WarehouseManagment/wiki/Typischer-Arbeitsaltag-Warehousemanager)
-https://ta.planet-beruf.de/tagesablauf-kaufmann-frau-fur-spedition-und-logistikdienstleistung#101436
-[Digitaler Prototyp ](https://github.com/maxmoehl/WarehouseManagment/wiki/Digitaler-Prototyp)
+* [Digitaler Prototyp ](https://github.com/maxmoehl/WarehouseManagment/wiki/Digitaler-Prototyp)
 * [Userdoku](https://github.com/maxmoehl/WarehouseManagment/blob/master/README.md)
 * [Recherche zum Thema "the future of the professions"](https://github.com/maxmoehl/WarehouseManagment/wiki/The-Future-of-the-Professions)
 * [Technische Dokumentation](https://github.com/maxmoehl/WarehouseManagment/wiki/Technische-Dokumetation)
