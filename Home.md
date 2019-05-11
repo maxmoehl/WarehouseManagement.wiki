@@ -18,6 +18,8 @@ https://ta.planet-beruf.de/tagesablauf-kaufmann-frau-fur-spedition-und-logistikd
 * [Userdoku](https://github.com/maxmoehl/WarehouseManagment/blob/master/README.md)
 * [Recherche zum Thema "the future of the professions"](https://github.com/maxmoehl/WarehouseManagment/wiki/The-Future-of-the-Professions)
 * [Technische Dokumentation](https://github.com/maxmoehl/WarehouseManagment/wiki/Technische-Dokumetation)
+  * [ER Diagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/ER-Diagramm)
+  * [Klassendiagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/Klassendiagramm)
   * [Controller](https://github.com/maxmoehl/WarehouseManagment/wiki/Controller)
   * [Map](https://github.com/maxmoehl/WarehouseManagment/wiki/Map)
   * [Roboter](https://github.com/maxmoehl/WarehouseManagment/wiki/Roboter)
