@@ -5,5 +5,7 @@ In diesem Teil werden die wichtigsten Funktionalitäten und Konzepte hinter dem 
 Das ganze Projekt ist in 2 Pakete eingeteilt: [gui](https://maxmoehl.github.io/warehousemanagment/gui/package-summary.html) für alle rein grafischen Komponenten und [navigation](https://maxmoehl.github.io/warehousemanagment/navigation/package-summary.html) für alle Komponenten die mit der Navigation über die [Map](https://maxmoehl.github.io/warehousemanagment/Map.html) zu tun haben. Alle Klassen die nicht klar in eins der beiden Pakete eingeordnet werden konnten, gehören zum übergeordneten Paket [warehousemanagment](https://maxmoehl.github.io/warehousemanagment/package-summary.html).
 * warehousemanagement
   * [Map](https://github.com/maxmoehl/WarehouseManagment/wiki/Map)
+  * [Controller](https://github.com/maxmoehl/WarehouseManagment/wiki/Map)
 * warehousemanagement/navigation
   * [Roboter](https://github.com/maxmoehl/WarehouseManagment/wiki/Roboter)
+  * [Nodes](https://github.com/maxmoehl/WarehouseManagment/wiki/Nodes)
