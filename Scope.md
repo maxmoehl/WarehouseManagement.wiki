@@ -1,7 +1,7 @@
-Auf dieser Seite wird definiert wo die Grenzen der Anwendung liegen und über welche Kanäle/an welchen Stellen die Anwendung nach draußen kommunizieren würde.
+Um das System in einem realen Szenario einzusetzen, wird ein Server mit einer Datenbank benötigt.
 
 ### [Roboter](https://github.com/maxmoehl/WarehouseManagment/wiki/Roboter)
-Sämtlicher Code der Roboterklasse könnte entweder zentral auf einem Server ausgeführt werden oder lokal auf den einzelnen Robotern. Den Code auf die Roboter auszulagern hätte den Vorteil das man keine Latenzzeiten hat und das ein zentraler Server weniger belastet würde. Wenn der Code auf einem zentralen Server ausgeführt würde, würden die load() und move() Methoden über das Netzwerk an die physischen Roboter kommuniziert.
+Sämtlicher Code der Roboterklasse könnte entweder zentral auf einem Server ausgeführt werden oder lokal auf den einzelnen Robotern. Den Code auf die Roboter auszulagern hätte den Vorteil, dass man keine Latenzzeiten hat und das ein zentraler Server weniger belastet würde. Wenn der Code auf einem zentralen Server ausgeführt würde, würden die Anweisungen der load() und move() Methoden über das Netzwerk an die physischen Roboter kommuniziert.
 
 In jedem Fall stehen die Roboter in direkter Kommunikation mit dem Server um Informationen über ihre genaue Position, die aktuelle Ladung und die Route zu teilen.
 
