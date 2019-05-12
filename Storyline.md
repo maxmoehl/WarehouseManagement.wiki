@@ -10,4 +10,4 @@
 ## gewählte Lösung
 
 
-## [Prototyp] (www.github.de)
+## [Prototyp](https://github.com/maxmoehl/WarehouseManagment)
