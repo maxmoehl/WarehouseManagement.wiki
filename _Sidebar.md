@@ -1,28 +1,40 @@
-Protokolle (in chronologischer Reihnfolge):
-* [Kick-Off & Design Thinking (mit Persona)](https://github.com/maxmoehl/WarehouseManagment/wiki/Kick-Off-&-Design-Thinking)
-* [Planung von Struktur und Aufgabenverteilung](https://github.com/maxmoehl/WarehouseManagment/wiki/Planung-von-Struktur-und-Aufgabenverteilung)
-* [Übersicht verschaffen, weitere Assignments, Anlegen neuer Issues](https://github.com/maxmoehl/WarehouseManagment/wiki/Übersicht-verschaffen,-weitere-Assignments,-Anlegen-neuer-Issues)
-* [Internes Review und Vorbereitung auf offizielles Review](https://github.com/maxmoehl/WarehouseManagment/wiki/Internes-Review-und-Vorbereitung-auf-offizielles-Review)
-* [Letztes Meeting vor Review 09.05.19](https://github.com/maxmoehl/WarehouseManagment/wiki/Letztes-Meeting-vor-Review-09.05.19)
-* [Review Notizen 10.05.19](https://github.com/maxmoehl/WarehouseManagment/wiki/Review-Notizen-10.05.19)
-
-Dokumente:
-* [Scope](https://github.com/maxmoehl/WarehouseManagment/wiki/Scope)
-* [ER Diagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/ER-Diagramm)
-* [Klassendiagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/Klassendiagramm)
-* Architekturdiagramm
-* [Digitaler Prototyp](https://github.com/maxmoehl/WarehouseManagment/wiki/Digitaler-Prototyp)
-* [typischer Arbeitstag eines Lagermanagers](https://github.com/maxmoehl/WarehouseManagment/wiki/Typischer-Arbeitsaltag-Warehousemanager)
-* [Digitaler Prototyp ](https://github.com/maxmoehl/WarehouseManagment/wiki/Digitaler-Prototyp)
-* [Userdoku](https://github.com/maxmoehl/WarehouseManagment/blob/master/README.md)
-* [Recherche zum Thema "the future of the professions"](https://github.com/maxmoehl/WarehouseManagment/wiki/The-Future-of-the-Professions)
-* [Technische Dokumentation](https://github.com/maxmoehl/WarehouseManagment/wiki/Technische-Dokumetation)
-  * [ER Diagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/ER-Diagramm)
-  * [Klassendiagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/Klassendiagramm)
-  * [Controller](https://github.com/maxmoehl/WarehouseManagment/wiki/Controller)
-  * [Map](https://github.com/maxmoehl/WarehouseManagment/wiki/Map)
-  * [Roboter](https://github.com/maxmoehl/WarehouseManagment/wiki/Roboter)
-  * [Nodes](https://github.com/maxmoehl/WarehouseManagment/wiki/Nodes)
-* [Storyline](https://github.com/maxmoehl/WarehouseManagment/wiki/Storyline)
-* Innovation
-* [Gliederung für Präsentation](https://github.com/maxmoehl/WarehouseManagment/wiki/Präsentationsstruktur-Gliederung)
+<details>
+    <summary>Protokolle (in chronologischer Reihnfolge):</summary>
+    <p>
+        <ul>
+            <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Kick-Off-&-Design-Thinking">Kick-Off & Design Thinking (mit Persona)</a></li>
+            <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Planung-von-Struktur-und-Aufgabenverteilung">Planung von Struktur und Aufgabenverteilung</a></li>
+            <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Übersicht-verschaffen,-weitere-Assignments,-Anlegen-neuer-Issues">Übersicht verschaffen, weitere Assignments, Anlegen neuer Issues</a></li>
+            <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Internes-Review-und-Vorbereitung-auf-offizielles-Review">Internes Review und Vorbereitung auf offizielles Review</a></li>
+            <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Letztes-Meeting-vor-Review-09.05.19">Letztes Meeting vor Review 09.05.19</li>
+            <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Review-Notizen-10.05.19">Review Notizen 10.05.19</a></li>
+        </ul>
+    </p>
+</details>
+<details>
+    <summary>Dokumente:</summary>
+    <p>
+        <ul>
+            <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Scope">Scope</a></li>
+            <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Typischer-Arbeitsaltag-Warehousemanager">Typischer Arbeitstag Warehousemanager</a></li>
+            <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Digitaler-Prototyp">Digitaler Prototyp</a></li>
+            <li><a href="https://github.com/maxmoehl/WarehouseManagment/blob/master/README.md">Userdoku</a></li>
+            <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/The-Future-of-the-Professions">Recherche zum Thema "the future of the professions"</a></li>
+            <li>
+                <a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Technische-Dokumetation">Technische Dokumentation</a>
+                <ul>
+                    <li>Architekturdiagramm</li>
+                    <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/ER-Diagramm">ER Diagramm</a></li>
+                    <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Klassendiagramm">Klassendiagramm</a></li>
+                    <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Controller">Controller</a></li>
+                    <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Map">Map</a></li>
+                    <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Roboter">Roboter</a></li>
+                    <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Nodes">Nodes</a></li>
+                </ul>
+            </li>
+            <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Storyline">Storyline</a></li>
+            <li>Innovation</li>
+            <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Präsentationsstruktur-Gliederung">Gliederung für Präsentation</a></li>
+        </ul>
+    </p>
+</details>
