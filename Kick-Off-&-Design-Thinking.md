@@ -35,10 +35,10 @@
 Der Warehousemanager eines mittelständischen Unternehmens, Günther Steiner, kämpft mit Papierkram und zeitaufwändigen/repitetiven Aufgaben und würde sich gerne einen besseren Überblick sein Lager verschaffen.
 
 ### Fotoprotokoll 
-![Brainstorming für Kundenwünsche](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/IMG_20190327_134644.jpg)
+![Brainstorming für Kundenwünsche](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/Design%20Thinking%201_1.jpg)
 
-![Persona - Günther Steiner](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/IMG_20190327_134752.jpg)
+![Persona - Günther Steiner](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/Design%20Thinking%201_2.jpg)
 
-![Zusammenfassung zum Problem](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/IMG_20190327_134804.jpg)
+![Zusammenfassung zum Problem](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/Design%20Thinking%201_3.jpg)
 
 ![Paper Prototype](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/prototyp%20WarehouseManagement.png)
