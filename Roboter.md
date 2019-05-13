@@ -4,7 +4,7 @@ Ein Roboter ist immer einer [DeliveryNode](https://maxmoehl.github.io/warehousem
 
 Ein kompletter Arbeitsdurchlauf ist in der [work](https://maxmoehl.github.io/warehousemanagment/navigation/Robot.html#work--)-Methode definiert. Hier ein Überblick wie diese Methode arbeitet:
 
-![Work](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/Robot%20Decision%20Tree.png)
+![Work](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures/Robot%20Decision%20Tree.svg)
 _(Alle Fotos sind unter [Pictures](https://github.com/maxmoehl/WarehouseManagment/blob/master/Pictures) in voller Auflösung zu finden)_
 
 Diese Methode wird, solange der Roboter arbeitet, in einer while-Schleife immer wieder aufgerufen. Die while-Schleife wird nur dann unterbrochen wenn der Roboter abgeschaltet werden soll (nach aufrufen der [shutdown](https://maxmoehl.github.io/warehousemanagment/navigation/Robot.html#shutdown--)-Methode) und das Inventar leer ist.
