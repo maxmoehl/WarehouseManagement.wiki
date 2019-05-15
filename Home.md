@@ -8,15 +8,12 @@ Protokolle (in chronologischer Reihnfolge):
 
 Dokumente:
 * [Scope](https://github.com/maxmoehl/WarehouseManagment/wiki/Scope)
-* [ER Diagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/ER-Diagramm)
-* [Klassendiagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/Klassendiagramm)
-* Architekturdiagramm
 * [Digitaler Prototyp](https://github.com/maxmoehl/WarehouseManagment/wiki/Digitaler-Prototyp)
 * [typischer Arbeitstag eines Lagermanagers](https://github.com/maxmoehl/WarehouseManagment/wiki/Typischer-Arbeitsaltag-Warehousemanager)
-* [Digitaler Prototyp ](https://github.com/maxmoehl/WarehouseManagment/wiki/Digitaler-Prototyp)
 * [Userdoku](https://github.com/maxmoehl/WarehouseManagment/blob/master/README.md)
 * [Recherche zum Thema "the future of the professions"](https://github.com/maxmoehl/WarehouseManagment/wiki/The-Future-of-the-Professions)
 * [Technische Dokumentation](https://github.com/maxmoehl/WarehouseManagment/wiki/Technische-Dokumetation)
+  * Architekturdiagramm
   * [ER Diagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/ER-Diagramm)
   * [Klassendiagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/Klassendiagramm)
   * [Controller](https://github.com/maxmoehl/WarehouseManagment/wiki/Controller)
