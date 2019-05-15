@@ -17,7 +17,7 @@
 * Manuelles testing kann reichen und muss nicht umbedingt in der Präsi erwähnt haben 
 * Testing kann auch in Lessons Learned erwähnt werden 
 * Wegen Deterministischen Ablauf, Teile können getestet werden 
-* Keine gute Coverage muss 
+* Keine perfekte Coverage erforderlich
 * Wegen guten Features wird das Testing Kriterium 
 
 
