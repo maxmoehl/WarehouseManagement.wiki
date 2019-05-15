@@ -18,7 +18,7 @@
 * Testing kann auch in Lessons Learned erwähnt werden 
 * Wegen Deterministischen Ablauf, Teile können getestet werden 
 * Keine perfekte Coverage erforderlich
-* Wegen guten Features wird das Testing Kriterium 
+* Wegen guten Features wird das Testing Kriterium nicht weniger stark bewertet
 
 
 ## Dokumentation: 
