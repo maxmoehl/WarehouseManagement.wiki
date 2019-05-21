@@ -13,7 +13,16 @@ Das Internet der Dinge wird zudem Datenmengen hervorbringen, von deren Analyse v
 
 * LKW-Führer: Im selbstfahrenden LKW wird der LKW-Fahrer zum LKW-Führer. Dank seiner ausgezeichneten Logistik-Kenntnisse ist er vor allem mit der Koordination von Transporten beschäftigt. Vor Ort ist er aber auch ein geschickter Verhandler und Problemlöser.
 [Quelle](https://www.mm-logistik.vogel.de/logistikjobs-der-zukunft-was-sich-durch-digitalisierung-aendert-a-635582/)
-## 2.2	Design Challange
+## 2.2	Design Challenge
+Problem erkennen und klar formulieren. Essentielle Fragen beantworten wie z.B. 
+Welche(s) Problem(e) versuchen wir zu lösen??​
+Welches Ziel versuchen wir zu erreichen?​
+Welche Möglichkeit gäbe es?​
+Was sind eventuelle Hindernisse?​
+Wer ist betroffen?​
+
+Ziele formulieren.
+
 ## 2.3	Persona 
 ## 2.4	Day in the life of (evtl Felix mit EPK)
 ## 2.5	Stakeholder Map 
