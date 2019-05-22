@@ -13,7 +13,7 @@ Dokumente:
 * [Userdoku](https://github.com/maxmoehl/WarehouseManagment/blob/master/README.md)
 * [Recherche zum Thema "the future of the professions"](https://github.com/maxmoehl/WarehouseManagment/wiki/The-Future-of-the-Professions)
 * [Technische Dokumentation](https://github.com/maxmoehl/WarehouseManagment/wiki/Technische-Dokumetation)
-  * Architekturdiagramm
+  * [Architekturdiagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/Architekturdiagramm)
   * [ER Diagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/ER-Diagramm)
   * [Klassendiagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/Klassendiagramm)
   * [Controller](https://github.com/maxmoehl/WarehouseManagment/wiki/Controller)
