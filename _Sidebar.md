@@ -23,13 +23,14 @@
             <li>
                 <a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Technische-Dokumetation">Technische Dokumentation</a>
                 <ul>
-                    <li>Architekturdiagramm</li>
+                    <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Architekturdiagramm">Architekturdiagramm</a></li>
                     <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/ER-Diagramm">ER Diagramm</a></li>
                     <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Klassendiagramm">Klassendiagramm</a></li>
                     <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Controller">Controller</a></li>
                     <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Map">Map</a></li>
                     <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Roboter">Roboter</a></li>
                     <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Nodes">Nodes</a></li>
+                    <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Tests">Tests</a></li>
                 </ul>
             </li>
             <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Storyline">Storyline</a></li>
