@@ -1,9 +1,10 @@
 # 1. Einleitung
-## 1.1	Hinführung zum Thema „The future of the professions”
-## 1.2  Literaturen und Statistiken 
+## 1.1	Die Welt im Wandel 
+## 1.2  Prognose: "The future of professions" 
 
 #  2	Das Berufsbild des Warehousemanagers (+Veränderung in Zukunft)  
-## 2.1	Berufsbild
+## 2.1 Traditionelles Berufsbild
+Eingehen auf den Spediteur. 
 In Zukunft: 
 * Roboterkoordinator:
 Lageristen - und alle die an der Rampe arbeiten - müssen schon heute oft den Umgang mit Datenbrillen oder intelligenten Handschuhen beherrschen. Und bereits in knapp einem Fünftel der Lager sind fahrerlose Staplersysteme und Smart Container im Einsatz. Das wird Roboterkoordinatoren erfordern, die den Einsatz der Maschinen planen und überwachen.
