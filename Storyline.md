@@ -30,3 +30,10 @@ Beantwortet die Frage in welchem Bereich Schwerpunkte gesetzt werden müssen.
 Unsere Lösungsidee wird in Form unseres Prototyps dargestellt. 
 
 ## [Prototyp](https://github.com/maxmoehl/WarehouseManagment)
+
+## Gewinner und Verlierer
+Im Zuge der Digitalisierung ist es auch für kleinere und mittelständische Unternehmen unerlässlich, sich technologisch weiter zu entwickeln um auch expandieren zu können. 
+Verlierer hierbei sind oft jedoch die Mitarbeiter, wodurch oft der soziale Aspekt vernachlässigt wird. 
+Auch wenn viele Arbeitsplätze zu beginn gestrichen werden, sollte man beachten dass mit der Einführung von neuen und fortgeschrittenen Technologien auf langer sich das Unternehmen expandieren und somit auch neue Arbeitskräfte schaffen kann. 
+Gewinnen sind zum einen natürlich die Unternehmen welche es schaffen durch Technologien ihren Gewinn zu steigern. Zum anderen jedoch auch diejenigen auf dem Arbeitsmarkt, welche bereit sich beruflich fortzubilden und weiter zu entwickeln. 
+Conclusio: Die Digitalisierung wird unweigerlich Arbeitsplätze kosten, schafft aber auch neue Berufsbilder welche es bisher sehr selten oder garnicht gegeben hat. 
