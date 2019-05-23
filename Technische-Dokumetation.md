@@ -7,6 +7,7 @@ Das ganze Projekt ist in 2 Pakete eingeteilt: [gui](https://maxmoehl.github.io/w
 ### Diagramme:
 * [ER Diagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/ER-Diagramm)
 * [Klassendiagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/Klassendiagramm)
+* [Architekturdiagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/Architekturdiagramm)
 ### Klassen:
 * warehousemanagement
   * [Map](https://github.com/maxmoehl/WarehouseManagment/wiki/Map)
