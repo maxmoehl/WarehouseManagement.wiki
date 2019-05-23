@@ -11,7 +11,7 @@ Dokumente:
 * [Typischer Arbeitstag eines Lagermanagers](https://github.com/maxmoehl/WarehouseManagment/wiki/Typischer-Arbeitsaltag-Warehousemanager)
 * [Digitaler Prototyp](https://github.com/maxmoehl/WarehouseManagment/wiki/Digitaler-Prototyp)
 * [Userdoku](https://github.com/maxmoehl/WarehouseManagment/blob/master/README.md)
-* [Recherche zum Thema "the future of the professions"](https://github.com/maxmoehl/WarehouseManagment/wiki/The-Future-of-the-Professions)
+* [Recherche zum Thema "the future of professions"](https://github.com/maxmoehl/WarehouseManagment/wiki/The-Future-of-Professions)
 * [Technische Dokumentation](https://github.com/maxmoehl/WarehouseManagment/wiki/Technische-Dokumetation)
   * [Architekturdiagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/Architekturdiagramm)
   * [ER Diagramm](https://github.com/maxmoehl/WarehouseManagment/wiki/ER-Diagramm)
