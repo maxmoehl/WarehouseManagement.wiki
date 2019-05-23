@@ -19,7 +19,7 @@
             <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Typischer-Arbeitsaltag-Warehousemanager">Typischer Arbeitstag Warehousemanager</a></li>
             <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Digitaler-Prototyp">Digitaler Prototyp</a></li>
             <li><a href="https://github.com/maxmoehl/WarehouseManagment/blob/master/README.md">Userdoku</a></li>
-            <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/The-Future-of-the-Professions">Recherche zum Thema "the future of the professions"</a></li>
+            <li><a href="https://github.com/maxmoehl/WarehouseManagment/wiki/The-Future-of-Professions">Recherche zum Thema "the future of professions"</a></li>
             <li>
                 <a href="https://github.com/maxmoehl/WarehouseManagment/wiki/Technische-Dokumetation">Technische Dokumentation</a>
                 <ul>
