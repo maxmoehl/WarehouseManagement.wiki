@@ -22,5 +22,4 @@ Dokumente:
   * [Nodes](https://github.com/maxmoehl/WarehouseManagment/wiki/Nodes)
   * [Tests](https://github.com/maxmoehl/WarehouseManagment/wiki/Tests)
 * [Storyline](https://github.com/maxmoehl/WarehouseManagment/wiki/Storyline)
-* Innovation
 * [Gliederung für Präsentation](https://github.com/maxmoehl/WarehouseManagment/wiki/Präsentationsstruktur-Gliederung)
