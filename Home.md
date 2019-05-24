@@ -1,7 +1,6 @@
 Protokolle (in chronologischer Reihnfolge):
 * [Kick-Off & Design Thinking (mit Persona)](https://github.com/maxmoehl/WarehouseManagment/wiki/Kick-Off-&-Design-Thinking)
 * [Planung von Struktur und Aufgabenverteilung](https://github.com/maxmoehl/WarehouseManagment/wiki/Planung-von-Struktur-und-Aufgabenverteilung)
-* [Übersicht verschaffen, weitere Assignments, Anlegen neuer Issues](https://github.com/maxmoehl/WarehouseManagment/wiki/Übersicht-verschaffen,-weitere-Assignments,-Anlegen-neuer-Issues)
 * [Internes Review und Vorbereitung auf offizielles Review](https://github.com/maxmoehl/WarehouseManagment/wiki/Internes-Review-und-Vorbereitung-auf-offizielles-Review)
 * [Letztes Meeting vor Review 09.05.19](https://github.com/maxmoehl/WarehouseManagment/wiki/Letztes-Meeting-vor-Review-09.05.19)
 * [Review Notizen 10.05.19](https://github.com/maxmoehl/WarehouseManagment/wiki/Review-Notizen-10.05.19)
