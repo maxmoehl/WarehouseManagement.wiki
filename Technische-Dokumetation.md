@@ -1,4 +1,4 @@
-_(Links innerhalb des Fließtexts zeigen auf https://maxmoehl.github.io/warehousemanagement_doku/, Links in Listen zeigen auf Unterseiten innerhalb des Wikis)_
+_(Links innerhalb des Fließtexts zeigen auf https://maxmoehl.github.io/WarehouseManagement/, Links in Listen zeigen auf Unterseiten innerhalb des Wikis)_
 
 In diesem Teil werden die wichtigsten Funktionalitäten und Konzepte hinter dem Programm erklärt. Eine ausführliche Dokumentation der einzelnen Klassen, Methoden und Variablen kann man [hier](https://maxmoehl.github.io/warehousemanagement_doku/) einsehen.
 
