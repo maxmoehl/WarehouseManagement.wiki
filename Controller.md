@@ -1,3 +1,3 @@
-Der [Controller](https://maxmoehl.github.io/warehousemanagement_doku/warehousemanagement/Controller.html) ist die Klasse, die die Initialisierung des GUIs übernimmt, die Zeit und Sensoren die erkennen ob ein neuer LKW (ein neues [Shipment](https://maxmoehl.github.io/warehousemanagement_doku/warehousemanagement/Shipment.html)) ankommt simuliert.
+Der [Controller](https://maxmoehl.github.io/WarehouseManagement/warehousemanagement/Controller.html) ist die Klasse, die die Initialisierung des GUIs übernimmt, die Zeit und Sensoren die erkennen ob ein neuer LKW (ein neues [Shipment](https://maxmoehl.github.io/WarehouseManagement/warehousemanagement/Shipment.html)) ankommt simuliert.
 
 Im einer realen Anwendung würde diese Klasse rausfallen da alle Aufgaben entweder durch Sensoren oder die tatsächliche Zeit ersetzt würden.
